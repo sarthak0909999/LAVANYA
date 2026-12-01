@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lavanya — Couture Atelier</title>
+  <meta name="description" content="Lavanya — the essence of fashion. A couture atelier of occasionwear: bridal lehengas, concept sarees, column skirts and sherwanis, cut by hand for the days that ask for something permanent.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lavanya — Couture Atelier">
+  <meta property="og:description" content="The essence of fashion. Couture occasionwear, cut by hand for the days that ask for something permanent.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header" id="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top" aria-label="Lavanya the essence of fashion — go to home" data-wordmark>
+        <span class="wordmark__name" data-wordmark-name>Lavanya</span>
+        <span class="wordmark__sub" data-wordmark-sub>the essence of fashion</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li><a href="#top" class="nav-link is-current">Home</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#arrivals" class="nav-link">New Arrivals</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#visit" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn" type="button" data-search-open aria-expanded="false" aria-controls="search-panel" aria-label="Search">
+          <span class="icon-btn__glyph" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.8 12.8 17 17"/></svg>
+          </span>
+          <span class="icon-btn__label">Search</span>
+        </button>
+        <a class="btn btn--ink header-cta" href="#appointment">Book an Appointment</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" data-mobile-nav hidden>
+      <nav aria-label="Mobile">
+        <ul>
+          <li><a href="#top" data-nav-close>Home</a></li>
+          <li><a href="#collections" data-nav-close>Collections</a></li>
+          <li><a href="#arrivals" data-nav-close>New Arrivals</a></li>
+          <li><a href="#about" data-nav-close>About</a></li>
+          <li><a href="#visit" data-nav-close>Contact</a></li>
+          <li><a href="#appointment" data-nav-close class="mobile-nav__cta">Book an Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================= SEARCH PANEL ======================= -->
+  <div class="search-panel" id="search-panel" data-search-panel hidden>
+    <div class="search-panel__scrim" data-search-close></div>
+    <div class="search-panel__body" role="dialog" aria-modal="true" aria-label="Search the atelier index">
+      <form class="search-form" data-search-form>
+        <label class="search-form__label" for="search-input">Search collections, styles and sections</label>
+        <div class="search-form__row">
+          <input id="search-input" type="search" name="q" placeholder="lehenga, saree, campaign…" autocomplete="off" data-search-input>
+          <button class="btn btn--ink" type="submit">Search</button>
+        </div>
+      </form>
+      <p class="search-panel__status" role="status" data-search-status aria-live="polite"></p>
+      <ul class="search-results" data-search-results></ul>
+      <button class="search-panel__close" type="button" data-search-close>Close</button>
+    </div>
+  </div>
+
+  <!-- ======================= CHAPTER RAIL ======================= -->
+  <aside class="chapter-rail" data-chapter-rail aria-label="Section progress">
+    <span class="chapter-rail__title">On this page</span>
+    <ol>
+      <li><a href="#top" data-rail-link="top" aria-label="Go to Home"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">Home</span></a></li>
+      <li><a href="#atelier" data-rail-link="atelier" aria-label="Go to The Atelier"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">The Atelier</span></a></li>
+      <li><a href="#collections" data-rail-link="collections" aria-label="Go to Collections"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">Collections</span></a></li>
+      <li><a href="#arrivals" data-rail-link="arrivals" aria-label="Go to Arrivals"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">Arrivals</span></a></li>
+      <li><a href="#campaign" data-rail-link="campaign" aria-label="Go to Campaign"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">Campaign</span></a></li>
+      <li><a href="#about" data-rail-link="about" aria-label="Go to About"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">About</span></a></li>
+      <li><a href="#visit" data-rail-link="visit" aria-label="Go to Visit"><span class="chapter-rail__dot" aria-hidden="true"></span><span class="chapter-rail__name">Visit</span></a></li>
+    </ol>
+    <span class="chapter-rail__progress" data-rail-progress aria-hidden="true"></span>
+  </aside>
+
+  <main id="main">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <figure class="media media--hero">
+        <img class="hero-slides__base" src="assets/img/hero-frames/frame-0.webp" alt="" aria-hidden="true" fetchpriority="high">
+        <div class="hero-slides" data-slideshow aria-hidden="true"></div>
+        <span class="hero__scrim" aria-hidden="true"></span>
+      </figure>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--bone hero__eyebrow" data-reveal>Autumn — Winter Couture · Volume I</p>
+        <h1 class="hero__title" id="hero-title" data-reveal>
+          The gown remembers<br>
+          <em>the hand that made it.</em>
+        </h1>
+        <p class="hero__lede" data-reveal>
+          Lavanya is an atelier of occasionwear — bridal lehengas, concept sarees and column
+          skirts cut by hand, for the days that ask for something permanent.
+        </p>
+        <div class="hero__actions" data-reveal>
+          <a class="btn btn--bone" href="#appointment">Book an Appointment</a>
+          <a class="btn btn--ghost-bone" href="#collections">Explore Collections</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll-hint" href="#atelier" aria-label="Scroll to the atelier">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ======================= BRAND INTRO ======================= -->
+    <section class="section section--atelier" id="atelier" aria-labelledby="atelier-title">
+      <div class="shell shell--split">
+        <figure class="media media--portrait" data-reveal>
+          <div class="media__frame" style="--ratio: 4/5" role="img" aria-label="Placeholder image: atelier interior, hands at work on embroidery, 4:5">
+            <span class="media__tag">IMG · atelier-hands.jpg · 1200×1500</span>
+          </div>
+        </figure>
+
+        <div class="section__body">
+          <p class="eyebrow" data-reveal>The Atelier</p>
+          <h2 class="section-title" id="atelier-title" data-reveal>
+            A lehenga is not purchased.<br><em>It is agreed upon.</em>
+          </h2>
+          <blockquote class="pull-quote" data-reveal>
+            <p>
+              “ <span class="ph" data-verify="Replace with approved founder copy before launch">A couture piece is a conversation that takes months —
+              over fabric, over fittings, over tea. We are simply the ones holding the needle.</span> ”
+            </p>
+            <footer>— <span class="ph" data-verify="Designer name to be supplied">The Founder</span>, Lavanya</footer>
+          </blockquote>
+          <p class="section__prose" data-reveal>
+            Every piece begins at the frame, not the catalogue. We drape on the body in the room,
+            then cut — luminous handlooms, zardozi worked by karigars we have trained beside for years,
+            silhouettes drafted to move with the woman wearing them rather than around her.
+          </p>
+          <p class="section__prose" data-reveal>
+            <span class="ph" data-verify="Approve atelier history / credentials or remove before launch">Founded in the atelier tradition of old Delhi, the house keeps its fittings slow on purpose.</span>
+          </p>
+          <a class="link-arrow" href="#about" data-reveal>Read the house story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= COLLECTIONS ======================= -->
+    <section class="section section--collections" id="collections" aria-labelledby="collections-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Collections</p>
+          <h2 class="section-title" id="collections-title" data-reveal>Shop by Category</h2>
+          <p class="section-head__lede" data-reveal>Six houses of work, each cut from the same discipline. Enquire on any category to open an appointment enquiry.</p>
+        </header>
+
+        <ul class="collection-grid" role="list">
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-lehenga.webp">
+                  <img src="assets/img/collections/cat-lehenga.jpg" alt="Hand-embroidered periwinkle bridal lehenga with a scalloped choli and draped dupatta" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Lehengas</h3>
+              <p>Bridal and occasion, framed by hand</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Lehengas">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-saree.webp">
+                  <img src="assets/img/collections/cat-saree.jpg" alt="Blush silk saree with tonal floral embroidery and a stone-worked border" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Concept Sarees</h3>
+              <p>Drapes drafted, not simply woven</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Concept Sarees">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-column-skirt.webp">
+                  <img src="assets/img/collections/cat-column-skirt.jpg" alt="Olive column silhouette with long sleeves and tonal gold embroidery" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Column Skirts</h3>
+              <p>One line, no ornament but the seam</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Column Skirts">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-coord-set.webp">
+                  <img src="assets/img/collections/cat-coord-set.jpg" alt="Lime green kurta and palazzo co-ord set with mirror embroidery" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Co-ord Sets</h3>
+              <p>Occasionwear that packs and travels</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Co-ord Sets">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-gown.webp">
+                  <img src="assets/img/collections/cat-gown.jpg" alt="Blush pink anarkali gown with zardozi panelling and an organza dupatta" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Gowns & Anarkalis</h3>
+              <p>Evening weight, couture structure</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Gowns & Anarkalis">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+          <li class="collection-card" data-reveal>
+            <figure class="media media--card">
+              <div class="media__frame" style="--ratio: 4/5">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/collections/cat-sherwani.webp">
+                  <img src="assets/img/collections/cat-sherwani.jpg" alt="Teal and gold sherwani-cut kurta with embroidered straight pants" width="1200" height="1500" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="collection-card__body">
+              <h3>Sherwanis</h3>
+              <p>Ceremony for him, cut with the same hand</p>
+              <a class="collection-card__link" href="#visit" data-enquire="Sherwanis">Enquire<span aria-hidden="true"> →</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= NEW ARRIVALS ======================= -->
+    <section class="section section--arrivals" id="arrivals" aria-labelledby="arrivals-title">
+      <div class="shell">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="eyebrow" data-reveal>New Arrivals</p>
+            <h2 class="section-title" id="arrivals-title" data-reveal>The Index</h2>
+          </div>
+          <p class="section-head__lede" data-reveal>Pieces leaving the atelier this season. Full pricing is quoted on enquiry — every piece is made to measure.</p>
+        </header>
+
+        <ol class="arrival-index" role="list">
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">01</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-01.webp">
+                  <img src="assets/img/arrivals/arrival-01.jpg" alt="Hand-embroidered bridal lehenga, still from a studio film" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Ila</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Bridal Lehenga</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Ila — Bridal Lehenga">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">02</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-02.webp">
+                  <img src="assets/img/arrivals/arrival-02.jpg" alt="Still from a boutique film" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Rosaline</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Concept Saree</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Rosaline — Concept Saree">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">03</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-03.webp">
+                  <img src="assets/img/arrivals/arrival-03.jpg" alt="Still from a boutique film" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Marjorie</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Column Skirt</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Marjorie — Column Skirt">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">04</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-04.webp">
+                  <img src="assets/img/arrivals/arrival-04.jpg" alt="Butter yellow embroidered palazzo suit" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Naayab</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Co-ord Set</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Naayab — Co-ord Set">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">05</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-05.webp">
+                  <img src="assets/img/arrivals/arrival-05.jpg" alt="Still from a boutique film" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Wreath</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Anarkali Gown</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Wreath — Anarkali Gown">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+          <li class="arrival-row" data-reveal>
+            <span class="arrival-row__no" aria-hidden="true">06</span>
+            <figure class="media media--row">
+              <div class="media__frame" style="--ratio: 3/4">
+                <picture class="media__picture">
+                  <source type="image/webp" srcset="assets/img/arrivals/arrival-06.webp">
+                  <img src="assets/img/arrivals/arrival-06.jpg" alt="Still from a boutique film" width="900" height="1200" decoding="async">
+                </picture>
+              </div>
+            </figure>
+            <div class="arrival-row__body">
+              <h3>Ebony</h3>
+              <p class="arrival-row__meta"><span class="ph" data-verify="Placeholder style name">Sherwani</span> · Volume I</p>
+            </div>
+            <a class="arrival-row__action" href="#visit" data-enquire="Ebony — Sherwani">Enquire<span aria-hidden="true"> →</span></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================= CAMPAIGN ======================= -->
+    <section class="section section--campaign" id="campaign" aria-labelledby="campaign-title">
+      <figure class="media media--fullbleed" data-reveal>
+        <div class="media__frame" style="--ratio: 21/9">
+          <picture class="media__picture">
+            <source type="image/webp" srcset="assets/img/sections/campaign-volume-I.webp">
+            <img src="assets/img/sections/campaign-volume-I.jpg" alt="Bridal triptych — ivory couture, blush lehenga, maroon saree" width="2400" height="1030" decoding="async">
+          </picture>
+        </div>
+      </figure>
+      <div class="campaign-overlay" data-reveal>
+        <p class="eyebrow eyebrow--bone">Campaign · Volume I</p>
+        <h2 class="section-title section-title--bone" id="campaign-title">Veiled in Ivory</h2>
+        <p class="campaign-overlay__copy">
+          <span class="ph" data-verify="Replace with approved campaign copy">Shot over two mornings in the atelier — one roll of film, no retouching.
+          The campaign is the room as it actually is.</span>
+        </p>
+        <a class="btn btn--bone" href="#visit" data-enquire="Campaign — Veiled in Ivory">Enquire about Volume I</a>
+      </div>
+    </section>
+
+    <!-- ======================= ABOUT ======================= -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="shell shell--split shell--split-reverse">
+        <figure class="media media--portrait" data-reveal>
+          <div class="media__frame" style="--ratio: 4/5">
+            <picture class="media__picture">
+              <source type="image/webp" srcset="assets/img/sections/house-store.webp">
+              <img src="assets/img/sections/house-store.jpg" alt="Lavanya flagship boutique interior with mannequins in embroidered kurta sets" width="1200" height="1500" decoding="async">
+            </picture>
+          </div>
+        </figure>
+        <div class="section__body">
+          <p class="eyebrow" data-reveal>The House</p>
+          <h2 class="section-title" id="about-title" data-reveal>Slow is the whole method.</h2>
+          <p class="section__prose" data-reveal>
+            <span class="ph" data-verify="Replace with verified house history — no invented claims before launch">
+            The house grew out of a single fitting room and a refusal to hurry. Three fittings,
+            hand-finishing, and a karigar’s name on every piece. We do not run seasonal clearance;
+            pieces leave the atelier when they are finished, and not a day earlier.</span>
+          </p>
+          <dl class="stat-row" data-reveal>
+            <div class="stat">
+              <dt>Fittings per bridal piece</dt>
+              <dd class="ph" data-verify="Insert verified number">[3]</dd>
+            </div>
+            <div class="stat">
+              <dt>Karigars on the floor</dt>
+              <dd class="ph" data-verify="Insert verified number">[12]</dd>
+            </div>
+            <div class="stat">
+              <dt>Days, drape to delivery</dt>
+              <dd class="ph" data-verify="Insert verified number">[90+]</dd>
+            </div>
+          </dl>
+          <a class="link-arrow" href="#visit" data-reveal>Visit the atelier</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= STORE / CONTACT / APPOINTMENT ======================= -->
+    <section class="section section--visit" id="visit" aria-labelledby="visit-title">
+      <div class="shell shell--visit">
+        <div class="visit-info" data-reveal>
+          <p class="eyebrow">Visit</p>
+          <h2 class="section-title" id="visit-title">The Atelier</h2>
+
+          <address class="visit-address">
+            <span class="ph" data-verify="Insert verified flagship address before launch">
+              Lavanya Flagship<br>
+              [Street address]<br>
+              [City, State PIN]
+            </span>
+          </address>
+
+          <dl class="visit-meta">
+            <div><dt>Hours</dt><dd><span class="ph" data-verify="Insert verified hours">Mon–Sat, 11:00 – 19:00 · by appointment</span></dd></div>
+            <div><dt>Telephone</dt><dd><a href="tel:+910000000000" class="ph" data-verify="Insert verified phone">[+91 00000 00000]</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hello@lavanya.example">hello@lavanya.example</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://instagram.com/" rel="noopener">@lavanya<span class="ph" data-verify="Insert verified handle">.couture</span></a></dd></div>
+          </dl>
+
+          <p class="visit-note"><span class="ph" data-verify="Map embed goes here once a verified address exists">Map integration is pending a verified address.</span></p>
+        </div>
+
+        <div class="appointment" id="appointment" data-reveal>
+          <h3 class="appointment__title">Book an Appointment</h3>
+          <p class="appointment__lede">Bespoke fittings are one client at a time. Tell us the occasion and we will hold a slot.</p>
+
+          <form class="form" data-appointment-form novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="ap-name">Name <span aria-hidden="true">*</span></label>
+                <input id="ap-name" name="name" type="text" required autocomplete="name">
+                <p class="field__error" data-error-for="ap-name" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="ap-email">Email <span aria-hidden="true">*</span></label>
+                <input id="ap-email" name="email" type="email" required autocomplete="email">
+                <p class="field__error" data-error-for="ap-email" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="ap-phone">Phone</label>
+                <input id="ap-phone" name="phone" type="tel" autocomplete="tel">
+                <p class="field__error" data-error-for="ap-phone" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="ap-date">Preferred date</label>
+                <input id="ap-date" name="date" type="date">
+                <p class="field__error" data-error-for="ap-date" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ap-category">Category of interest</label>
+              <select id="ap-category" name="category">
+                <option value="">Select a category</option>
+                <option>Lehengas</option>
+                <option>Concept Sarees</option>
+                <option>Column Skirts</option>
+                <option>Co-ord Sets</option>
+                <option>Gowns & Anarkalis</option>
+                <option>Sherwanis</option>
+              </select>
+              <p class="field__error" data-error-for="ap-category" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="ap-message">Tell us about the occasion <span aria-hidden="true">*</span></label>
+              <textarea id="ap-message" name="message" rows="4" required></textarea>
+              <p class="field__error" data-error-for="ap-message" role="alert"></p>
+            </div>
+
+            <button class="btn btn--ink btn--block" type="submit">Request Appointment</button>
+            <p class="form__status" role="status" data-form-status aria-live="polite"></p>
+            <p class="form__note">Demo build — the form validates in the browser and drafts an email to the atelier. No data is sent anywhere yet.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer" id="footer">
+    <div class="shell site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="wordmark wordmark--footer" href="#top" aria-label="Lavanya the essence of fashion — back to top" data-wordmark>
+          <span class="wordmark__name" data-wordmark-name>Lavanya</span>
+          <span class="wordmark__sub" data-wordmark-sub>the essence of fashion</span>
+        </a>
+        <p class="site-footer__blurb">
+          Occasionwear cut by hand. Bridal lehengas, concept sarees, column skirts and
+          sherwanis — made to measure, one fitting at a time.
+        </p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Boutique">
+        <h2>Boutique</h2>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#arrivals">New Arrivals</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Connect">
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="#appointment">Book an Appointment</a></li>
+          <li><a href="mailto:hello@lavanya.example">hello@lavanya.example</a></li>
+          <li><a href="https://instagram.com/" rel="noopener">Instagram</a></li>
+        </ul>
+      </nav>
+
+      <form class="site-footer__news" data-news-form novalidate>
+        <h2>The List</h2>
+        <p>New volumes, before they are photographed.</p>
+        <div class="field">
+          <label for="news-email">Email address</label>
+          <input id="news-email" name="email" type="email" required autocomplete="email">
+          <p class="field__error" data-error-for="news-email" role="alert"></p>
+        </div>
+        <button class="btn btn--bone btn--block" type="submit">Subscribe</button>
+        <p class="form__status" role="status" data-news-status aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="shell site-footer__base">
+      <p>© <span data-year>2026</span> Lavanya Couture Atelier — demo build. Brand name and copy pending final approval.</p>
+      <a href="#top" class="link-arrow link-arrow--quiet">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

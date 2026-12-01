@@ -1,0 +1,29 @@
+/* main.css — global overrides, reduced-motion, sections offsets */
+
+/* Reduced motion — kill every animation and transition, keep layout identical */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .hero__scroll-hint span { animation: none; }
+}
+
+/* Anchor targets clear the fixed header */
+#atelier, #collections, #arrivals, #campaign, #about, #visit, #appointment, #top {
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+.section--campaign, .section--visit { scroll-margin-top: var(--header-h); }
+
+/* Header stays solid once the user scrolls past the hero fold */
+.site-header.is-scrolled {
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+/* High-contrast print of the year etc. handled in JS */

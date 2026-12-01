@@ -1,0 +1,61 @@
+/* tokens.css — design tokens for Concept 01 "Ivory & Ink" */
+
+:root {
+  /* Palette — Concept 01: parchment ground, ink type, gold accent */
+  --paper:        #F5F1E8;   /* primary background            */
+  --paper-deep:   #EDE7D9;   /* alt section band              */
+  --paper-soft:   #FBF9F3;   /* card / inset surface          */
+  --ink:          #16130E;   /* primary text + inverse bands  */
+  --ink-soft:     #453F33;   /* secondary text on paper (AA)  */
+  --ink-faint:    #6E674F;   /* tertiary / meta text (AA)     */
+  --bone:         #F2EDE1;   /* text on ink                   */
+  --bone-soft:    #CFC7B4;   /* secondary text on ink         */
+  --gold:         #A8894E;   /* decorative rules, hairlines   */
+  --gold-deep:    #7A5F30;   /* text-safe accent (AA on paper)*/
+  --line:         rgba(22, 19, 14, 0.16);
+  --line-strong:  rgba(22, 19, 14, 0.42);
+  --line-inverse: rgba(242, 237, 225, 0.24);
+
+  /* Type */
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-ui:      "Jost", "Helvetica Neue", Arial, sans-serif;
+
+  --fs-hero:    clamp(2.75rem, 6.4vw, 6rem);
+  --fs-section: clamp(1.9rem, 3.6vw, 3.1rem);
+  --fs-card:    clamp(1.35rem, 1.8vw, 1.6rem);
+  --fs-lede:    clamp(1.02rem, 1.3vw, 1.2rem);
+  --fs-body:    1rem;
+  --fs-small:   0.8125rem;
+  --fs-micro:   0.6875rem;
+
+  --tracking-eyebrow: 0.22em;
+  --tracking-display: 0.015em;
+
+  /* Spacing scale */
+  --sp-1: 0.5rem;
+  --sp-2: 0.75rem;
+  --sp-3: 1rem;
+  --sp-4: 1.5rem;
+  --sp-5: 2rem;
+  --sp-6: 3rem;
+  --sp-7: 4.5rem;
+  --sp-8: 6rem;
+  --sp-section: clamp(4.5rem, 9vw, 8rem);
+
+  /* Layout */
+  --shell: 1320px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --header-h: 4.75rem;
+
+  /* Motion */
+  --ease-silk:  cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-quiet: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:   240ms;
+  --dur-mid:    520ms;
+  --dur-slow:   900ms;
+
+  /* Elevation — kept paper-flat; shadow used sparingly */
+  --shadow-card: 0 18px 40px -28px rgba(22, 19, 14, 0.35);
+
+  color-scheme: light;
+}

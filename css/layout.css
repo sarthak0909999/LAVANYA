@@ -1,0 +1,81 @@
+/* layout.css — shells, grids, section bands */
+
+.shell {
+  width: min(100%, var(--shell));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--sp-section);
+}
+.section--atelier   { background: var(--paper); }
+.section--collections { background: var(--paper-deep); }
+.section--arrivals  { background: var(--paper); }
+.section--about     { background: var(--paper-deep); }
+.section--visit     { background: var(--paper); }
+
+/* Split layout: media + body, stacks at narrow widths */
+.shell--split {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: center;
+}
+.shell--split-reverse .media { order: 2; }
+
+@media (max-width: 900px) {
+  .shell--split { grid-template-columns: 1fr; }
+  .shell--split-reverse .media { order: 0; }
+}
+
+/* Visit section: info + appointment form side by side */
+.shell--visit {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+@media (max-width: 1024px) {
+  .shell--visit { grid-template-columns: 1fr; }
+}
+
+.section-head { max-width: 46rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.section-head--row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  justify-content: space-between;
+  align-items: end;
+  max-width: none;
+}
+.section-head__lede {
+  max-width: 26rem;
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+  line-height: 1.7;
+}
+
+/* Collections grid — 3 up editorial, 2 at tablet, 1 on mobile */
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.75rem) clamp(1rem, 2.4vw, 2rem);
+}
+@media (max-width: 1024px) { .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px)  { .collection-grid { grid-template-columns: 1fr; } }
+
+/* Footer grid */
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1.6fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  padding-block: var(--sp-7) var(--sp-6);
+}
+@media (max-width: 900px) {
+  .site-footer__grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .site-footer__grid { grid-template-columns: 1fr; }
+}
